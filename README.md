@@ -1,6 +1,6 @@
 # PA 5: The Scope Resolver
 
-Public template: https://github.com/cwillpinto/cs379-pa05-scope-resolver
+Public template: https://github.com/CS-USI/cs379-2026fa-pa05-scope-resolver
 
 Full assignment: `PA_05_The_Scope_Resolver.md`.
 
